@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>防詐 APP</title>
+<meta name="description" content="收到可疑訊息？貼上截圖或文字，看看像不像詐騙。">
+<link rel="icon" href="logo.svg">
+<style>
+body{margin:0;min-height:100vh;display:grid;place-content:center;justify-items:center;gap:16px;padding:24px;box-sizing:border-box;text-align:center;background:#eef3f7;color:#12263a;border-top:8px solid #12355b;font:20px/1.6 "Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif}
+h1{font-size:28px;margin:0}p{margin:0}
+button,a.call{font:inherit;font-weight:700;border:0;border-radius:10px;padding:12px 32px;min-height:56px;box-sizing:border-box;background:#12355b;color:#fff;text-decoration:none;cursor:pointer}
+a.call{background:#c8321f}[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<img src="logo.svg" alt="" width="72" height="72">
+<h1 id="title" role="status">正在開啟防詐 APP……</h1>
+<noscript><p>請開啟瀏覽器的 JavaScript 功能。</p></noscript>
+<p id="why" hidden>服務可能正在重新啟動，通常幾分鐘內會恢復。</p>
+<button id="retry" type="button" hidden>再試一次</button>
+<a class="call" id="call" href="tel:165" hidden>急需確認請撥 165</a>
+<script src="loader.js"></script>
+</body>
+</html>
