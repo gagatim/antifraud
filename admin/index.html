@@ -27,7 +27,7 @@ const go = async () => {
 		if (!/^https:\/\/[a-z0-9-]+\.trycloudflare\.com$/.test(url)) throw new Error();
 		const res = await fetch(`${url}/healthz`, { cache: "no-store", signal: AbortSignal.timeout(12000) });
 		if (!res.ok) throw new Error();
-		location.replace(`${url}/desk`);
+		location.replace(`${url}/desk/scam-guard`);
 	} catch {
 		$("title").textContent = "目前連不上後台";
 		$("why").hidden = $("retry").hidden = false;
